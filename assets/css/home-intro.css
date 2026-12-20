@@ -1,0 +1,29 @@
+.home-intro {
+  margin-bottom: 2rem;
+  padding: 1.25rem 1.5rem;
+  border: 1px solid #e4ecf5;
+  border-left: 4px solid #4183c4;
+  border-radius: 0 0.5rem 0.5rem 0;
+  background: #f6f9fc;
+}
+
+.home-intro h1 {
+  margin-top: 0.25rem;
+  margin-bottom: 0.75rem;
+}
+
+.home-intro p:last-child {
+  margin-bottom: 0;
+}
+
+[data-bs-theme="dark"] .home-intro {
+  border-color: #39393d;
+  border-left-color: #8ab4f8;
+  background: #232326;
+}
+
+@media (max-width: 576px) {
+  .home-intro {
+    padding: 1rem 1.1rem;
+  }
+}

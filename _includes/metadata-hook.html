@@ -2,4 +2,7 @@
   <meta name="robots" content="noindex, follow">
 {% endif %}
 <link rel="alternate" type="application/atom+xml" title="{{ site.title | escape }}" href="{{ '/feed.xml' | relative_url }}">
+{% if page.layout == 'home' %}
+<link rel="stylesheet" href="{{ '/assets/css/home-intro.css' | relative_url }}">
+{% endif %}
 {% include analytics.html %}
