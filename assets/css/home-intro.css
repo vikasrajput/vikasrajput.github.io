@@ -1,15 +1,27 @@
 .home-intro {
   margin-bottom: 2rem;
-  padding: 1.25rem 1.5rem;
-  border: 1px solid #e4ecf5;
-  border-left: 4px solid #4183c4;
-  border-radius: 0 0.5rem 0.5rem 0;
-  background: #f6f9fc;
+  padding: 1.5rem 1.75rem;
+  border: 1px solid #d4e5f5;
+  border-left: 6px solid #4183c4;
+  border-radius: 0.5rem;
+  background: #edf5fc;
+  box-shadow: 0 2px 8px rgb(34 72 108 / 8%);
+}
+
+.home-intro::before {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #346da3;
+  content: "A QUICK INTRO";
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
 }
 
 .home-intro h1 {
-  margin-top: 0.25rem;
+  margin-top: 0;
   margin-bottom: 0.75rem;
+  color: #1d4167;
 }
 
 .home-intro p:last-child {
@@ -17,13 +29,22 @@
 }
 
 [data-bs-theme="dark"] .home-intro {
-  border-color: #39393d;
+  border-color: #3a4653;
   border-left-color: #8ab4f8;
-  background: #232326;
+  background: #262d37;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 16%);
+}
+
+[data-bs-theme="dark"] .home-intro::before {
+  color: #8ab4f8;
+}
+
+[data-bs-theme="dark"] .home-intro h1 {
+  color: #e6edf5;
 }
 
 @media (max-width: 576px) {
   .home-intro {
-    padding: 1rem 1.1rem;
+    padding: 1.2rem;
   }
 }
