@@ -2,6 +2,7 @@
 layout: page
 title: TPC Benchmarks
 description: An introduction to Transaction Processing Performance Council benchmarks for data engineering, including OLTP, OLAP and workload performance measures.
+permalink: /utility/tpc-benchmarks/
 ---
 
 Dream of any Data Engineer? 

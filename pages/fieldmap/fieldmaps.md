@@ -2,10 +2,11 @@
 layout: page
 title: Field Maps for Data Services 
 description: One-page field maps for Azure SQL, SQL Server, PostgreSQL and MySQL, linking foundational features and well-architected guidance for cloud migration.
+permalink: /utility/field-maps/
 ---
 
 <br>
-[MySQL]({% link pages/fieldmap/azmysql.pdf %}) &emsp; &emsp; | &emsp; &emsp; [PostgreSQL]({% link pages/fieldmap/azpgsql.pdf %})  &emsp; &emsp; | &emsp; &emsp; [SQL Server]({% link pages/fieldmap/sql2022.pdf %})  &emsp; &emsp; | &emsp; &emsp;  [Azure SQL]({% link pages/fieldmap/azsql.pdf %})
+[MySQL]({% link pages/fieldmap/azmysql.pdf %}){:target="_blank" rel="noopener"} &emsp; &emsp; | &emsp; &emsp; [PostgreSQL]({% link pages/fieldmap/azpgsql.pdf %}){:target="_blank" rel="noopener"} &emsp; &emsp; | &emsp; &emsp; [SQL Server]({% link pages/fieldmap/sql2022.pdf %}){:target="_blank" rel="noopener"} &emsp; &emsp; | &emsp; &emsp; [Azure SQL]({% link pages/fieldmap/azsql.pdf %}){:target="_blank" rel="noopener"}
 <br>
 <br>
 

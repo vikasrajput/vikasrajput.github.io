@@ -2,6 +2,7 @@
 layout: page
 title: Azure Resilience Resources
 description: Find Vikas Rajput's Azure cloud infrastructure resilience playbook.
+permalink: /utility/azure-resilience-resources/
 sitemap: false
 noindex: true
 ---
