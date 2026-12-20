@@ -73,6 +73,7 @@ permalink: /:title/
 
 # Chirpy theme
 theme: jekyll-theme-chirpy
+theme_mode: light
 timezone: Australia/Melbourne
 paginate: 10
 toc: true
