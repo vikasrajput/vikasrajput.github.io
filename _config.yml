@@ -71,8 +71,9 @@ baseurl: ""
 
 permalink: /:title/
 
-# The release of Jekyll Now that you're using
-version: v1.2.0
+# Chirpy theme
+remote_theme: cotes2020/jekyll-theme-chirpy
+timezone: Australia/Melbourne
 
 # Jekyll 3 now only supports Kramdown for Markdown
 kramdown:
@@ -90,6 +91,7 @@ sass:
 
 # Use the following plug-ins
 plugins:
+  - jekyll-remote-theme
   - jekyll-seo-tag # Canonical URLs, metadata, social previews and structured data
   - jekyll-sitemap # Create a sitemap using the official Jekyll sitemap gem
   - jekyll-feed # Create an Atom feed using the official Jekyll feed gem
