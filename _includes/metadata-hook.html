@@ -1,0 +1,5 @@
+{% if page.noindex %}
+  <meta name="robots" content="noindex, follow">
+{% endif %}
+<link rel="alternate" type="application/atom+xml" title="{{ site.title | escape }}" href="{{ '/feed.xml' | relative_url }}">
+{% include analytics.html %}

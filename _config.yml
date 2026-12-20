@@ -72,8 +72,18 @@ baseurl: ""
 permalink: /:title/
 
 # Chirpy theme
-remote_theme: cotes2020/jekyll-theme-chirpy@v7.6.0
+theme: jekyll-theme-chirpy
 timezone: Australia/Melbourne
+paginate: 10
+toc: true
+
+github:
+  username: vikasrajput
+
+collections:
+  tabs:
+    output: false
+    sort_by: order
 
 # Jekyll 3 now only supports Kramdown for Markdown
 kramdown:
@@ -91,11 +101,11 @@ sass:
 
 # Use the following plug-ins
 plugins:
-  - jekyll-remote-theme
   - jekyll-seo-tag # Canonical URLs, metadata, social previews and structured data
   - jekyll-sitemap # Create a sitemap using the official Jekyll sitemap gem
-  - jekyll-feed # Create an Atom feed using the official Jekyll feed gem
-  - jekyll-tagging # VR: add tagging features 
+  - jekyll-paginate
+  - jekyll-archives
+  - jekyll-include-cache
 
 defaults:
   - scope:
@@ -114,6 +124,3 @@ exclude:
   - LICENSE
   - README.md
   - CNAME
-
-#VR: theme: jekyll-theme-slate
-theme: jekyll-theme-minimal

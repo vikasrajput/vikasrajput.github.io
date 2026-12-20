@@ -1,5 +1,6 @@
 ---
 layout: post
+mermaid: true
 title: Azure Cloud Infrastructure Resilience Playbook
 description: A phased Azure resilience playbook covering observability, fault isolation, data durability, safe deployments, scaling and continuous improvement.
 permalink: /resilience_playbook/
@@ -12,10 +13,10 @@ This playbook is tailored for Azure IaaS-heavy environments (VMs, VNets, Load Ba
 Guiding constraints: Retain IaaS compute (VMs / VMSS) and PaaS data services as the primary tier; Use IaaS-native or low-cost PaaS options; avoid forced rearchitecture; prioritise low-risk, high-impact changes first.
 
 ## At a Glance Process
-<div class="mermaid">
+```mermaid
 flowchart TD
   P1["Phase 1: Visibility and Baseline"] --> P2["Phase 2: Redundancy and Fault Isolation"] --> P3["Phase 3: Data Durability and Deployment Safety"] --> P4["Phase 4: Demand Management and Scalability"] --> P5["Phase 5: Observability and Continuous Resilience"]
-</div>
+```
 
 ## Phase 1: Visibility and Baseline
 Scope: Weeks 1–3. Instrument before you touch anything. Build observability before structural change. Without baseline data, priorities and outcomes are speculative.
