@@ -72,7 +72,7 @@ baseurl: ""
 permalink: /:title/
 
 # Chirpy theme
-remote_theme: cotes2020/jekyll-theme-chirpy
+remote_theme: cotes2020/jekyll-theme-chirpy@v7.6.0
 timezone: Australia/Melbourne
 
 # Jekyll 3 now only supports Kramdown for Markdown
