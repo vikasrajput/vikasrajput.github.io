@@ -1,15 +1,9 @@
 ---
 layout: page
 title: Utilities
-description: Explore Vikas Rajput's AI-agent directory, Azure Storage partition simulators and data service field maps for practical AI discovery and cloud architecture.
+description: Explore Vikas Rajput's Azure Storage partition simulators and data service field maps for practical cloud architecture.
 permalink: /utility/
 ---
-
-## [Top AI agents](https://vikasrajput.github.io/top-ai-agents/){:target="_blank" rel="noopener"}
-
-Find AI agents, frameworks, skills and tools by use case. Browse the **Top 50** by GitHub stars, discover **Rising alternatives**, and open profiles with practical uses, requirements and limitations.
-
-[Explore the Top 50](https://vikasrajput.github.io/top-ai-agents/#featured){:target="_blank" rel="noopener"} | [Discover rising alternatives](https://vikasrajput.github.io/top-ai-agents/#rising){:target="_blank" rel="noopener"}
 
 ## [Linux Field Notes](https://vikasrajput.github.io/linux-field-notes/){:target="_blank" rel="noopener"}
 
